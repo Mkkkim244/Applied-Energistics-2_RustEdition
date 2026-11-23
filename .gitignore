@@ -1,0 +1,9 @@
+/target/
+/.cache/
+/crash-reports/
+/logs/
+*.hmod
+*.hnmod
+*.minisig
+.DS_Store
+Thumbs.db
