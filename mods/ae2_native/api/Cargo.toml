@@ -1,0 +1,15 @@
+[package]
+name = "mod-ae2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Staged by horizon-launcher against the pinned Horizon 9f42064 source tree.
+# `mk_acl` is injected by horizon-launcher from `[dependencies] mk_acl = "^0.1"`
+# in horizon-mixin.toml — DO NOT declare `mk_acl` manually here.
+horizon-client = { git = "https://github.com/horizon-rust/horizon", rev = "9f42064c11efe7ef3e5ed2baad7ddc2a3b36eea0" }
+glam = "0.30"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+toml = "1"

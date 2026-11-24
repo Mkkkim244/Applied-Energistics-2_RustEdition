@@ -1,0 +1,6 @@
+[net]
+git-fetch-with-cli = true
+
+# Optional: uncomment below when co-developing locally against a sibling ../../botania/mk-acl checkout offline.
+# [patch."https://github.com/Mkkkim244/mk-acl.git"]
+# mk-acl-domain = { path = "../../botania/mk-acl/crates/mk-acl-domain" }

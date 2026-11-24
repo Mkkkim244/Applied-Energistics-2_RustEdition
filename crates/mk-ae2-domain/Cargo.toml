@@ -1,0 +1,12 @@
+[package]
+name = "mk-ae2-domain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure Rust domain state machines and addon SPI for Applied Energistics 2 on Horizon 9f42064 (zero horizon-client dependency)."
+
+[dependencies]
+mk-acl-domain.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true

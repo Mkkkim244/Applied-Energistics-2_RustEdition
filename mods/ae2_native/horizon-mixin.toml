@@ -1,0 +1,14 @@
+# Applied Energistics 2 Native Trait Mod for Horizon Nightly 9f42064 (MC 26.3).
+# STRICT INVARIANT: ZERO [[injection]] entries! All engine-internal pins live exclusively in mk_acl.
+[mod]
+id = "ae2"
+version = "0.1.0"
+
+[compatibility]
+horizon_revision = "9f42064c11efe7ef3e5ed2baad7ddc2a3b36eea0"
+
+[dependencies]
+mk_acl = "^0.1"
+
+[api]
+path = "api"
